@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", sans-serif;
+  
+  --color-dragon-red: #ff0000;
+  --color-dragon-neon: #ff3131;
+  --color-dragon-gold: #ffd700;
+  --color-dragon-black: #050505;
+  --color-dragon-dark: #0f0f0f;
+}
+
+@layer utilities {
+  .glow-red {
+    box-shadow: 0 0 15px rgba(255, 49, 49, 0.5);
+  }
+  .glow-red-hover:hover {
+    box-shadow: 0 0 25px rgba(255, 49, 49, 0.8);
+  }
+  .glow-gold {
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+  }
+  .text-glow-red {
+    text-shadow: 0 0 10px rgba(255, 49, 49, 0.8);
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-dragon-black text-white font-sans antialiased;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;800&display=swap');
